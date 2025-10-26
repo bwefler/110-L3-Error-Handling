@@ -8,4 +8,4 @@ try:
     number2 = float(user_input2)
     print("The sum of", number1, "and", number2, "is", number1 + number2)
 except:
-    print("That ain't a number!")
+    print("That is not a number.")
